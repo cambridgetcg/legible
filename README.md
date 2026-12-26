@@ -107,3 +107,8 @@ src/github/ the GitHub App (webhook handler, auth, check runs, report)
 src/server.ts  the webhook server (zero-dependency, bun)
 src/cli.ts     the `legible` command
 ```
+
+## Licence
+
+None is granted yet: `package.json` says `UNLICENSED`. You are welcome to read it. Please
+ask before you reuse it.
